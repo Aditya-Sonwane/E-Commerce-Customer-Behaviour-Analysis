@@ -1,0 +1,19 @@
+test,question,statistic,p_value,effect_size,p_holm,"significant (Holm, 5%)"
+Welch t-test on log values,Premium vs Standard: Total spend (3 years),t = 13.91,9.20e-43,Cohen's d (log) = 0.34,8.28e-42,yes
+Mann-Whitney U,Premium vs Standard: Total spend (3 years),"U = 9,179,826.50",1.33e-41,median ratio = 1.64,1.06e-40,yes
+Welch t-test on log values,Premium vs Standard: Spend per active year,t = 15.28,5.00e-51,Cohen's d (log) = 0.37,6.00e-50,yes
+Mann-Whitney U,Premium vs Standard: Spend per active year,"U = 9,320,697.50",1.85e-49,median ratio = 1.72,2.03e-48,yes
+Welch t-test on log values,Premium vs Standard: order value,t = 10.90,1.36e-27,Cohen's d (log) = 0.10,6.78e-27,yes
+Mann-Whitney U,Premium vs Standard: order value,"U = 297,329,630.50",7.69e-32,median ratio = 1.15,4.61e-31,yes
+Two-proportion z-test,Is the cancellation rate higher for cash on delivery?,z = 25.65,4.22e-145,difference (pp) = 5.44,5.49e-144,yes
+Two-proportion z-test,Is the return rate higher for Fashion?,z = 35.73,1.28e-279,difference (pp) = 8.75,1.79e-278,yes
+Two-proportion z-test,Do premium customers reorder (2+ orders) more often?,z = 6.85,7.24e-12,difference (pp) = 6.56,1.45e-11,yes
+Chi-square test of independence,Is age group associated with product category?,"chi2 = 2,728.06",0.00e+00,Cramer's V = 0.11,0.00e+00,yes
+Chi-square test of independence,Is gender (Male/Female) associated with product category?,"chi2 = 2,545.55",0.00e+00,Cramer's V = 0.21,0.00e+00,yes
+Chi-square test of independence,Is payment method associated with city tier?,"chi2 = 2,527.43",0.00e+00,Cramer's V = 0.15,0.00e+00,yes
+Chi-square test of independence,Is device associated with membership?,chi2 = 197.27,1.46e-43,Cramer's V = 0.06,1.46e-42,yes
+Chi-square test of independence,Is order status associated with product category?,"chi2 = 1,572.94",0.00e+00,Cramer's V = 0.12,0.00e+00,yes
+Chi-square test of independence,Is the return outcome associated with discount band? (non-cancelled orders),chi2 = 96.39,5.77e-20,Cramer's V = 0.04,2.31e-19,yes
+Kruskal-Wallis,Does spend per active year differ by city tier?,H = 71.98,2.35e-16,epsilon squared = 0.01,7.04e-16,yes
+Kruskal-Wallis,Does spend per active year differ by age group?,H = 12.32,1.51e-02,epsilon squared = 0.00,1.51e-02,yes
+Kruskal-Wallis,Does spend per active year differ by gender?,H = 153.45,4.77e-34,epsilon squared = 0.02,3.34e-33,yes

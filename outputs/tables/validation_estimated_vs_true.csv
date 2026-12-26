@@ -1,0 +1,24 @@
+effect,group,true,estimate,ci_low,ci_high,inside 95% interval
+Premium effect on unit price,Unit price (OLS),0.12,0.11433086491344144,0.10379511205838436,0.12486661776849851,yes
+Tier 1 effect on unit price (vs Tier 3),Unit price (OLS),0.06,0.06757460403445593,0.05354433636624763,0.08160487170266424,yes
+Tier 2 effect on unit price (vs Tier 3),Unit price (OLS),0.02,0.030794587433857656,0.015525024330944786,0.04606415053677053,yes
+Age effect on unit price (per year),Unit price (OLS),0.004,0.0040890247811470465,0.003542481596050302,0.004635567966243791,yes
+Discount effect (per percentage point),Items per order (Poisson),0.02,0.01969349982154784,0.01903955980076338,0.0203474398423323,yes
+Premium effect,Items per order (Poisson),0.08,0.0780122778615975,0.060926569295052614,0.0950979864281424,yes
+Premium order-rate ratio,Orders per year (Poisson),0.4054651081081644,0.4160194296843178,0.36806323786639666,0.463975621502239,yes
+"Order-rate ratio, Tier 2 vs Tier 1",Orders per year (Poisson),-0.05129329438755058,-0.0859564762629868,-0.1308101336003485,-0.04110281892562512,yes
+"Order-rate ratio, Tier 3 vs Tier 1",Orders per year (Poisson),-0.16251892949777494,-0.20473824238244895,-0.25939578553975173,-0.15008069922514616,yes
+Fashion vs Electronics: age (per 10 years),Category choice (multinomial logit),-0.09999999999999998,-0.0785656163050584,-0.11289743260343221,-0.044233800006684594,yes
+Fashion vs Electronics: female (vs male),Category choice (multinomial logit),1.0,1.0328468188101134,0.9756199926246152,1.0900736449956117,yes
+Home & Kitchen vs Electronics: age (per 10 years),Category choice (multinomial logit),0.55,0.5749087840507546,0.5402345112049071,0.6095830568966022,yes
+Home & Kitchen vs Electronics: female (vs male),Category choice (multinomial logit),0.7,0.6953779661535149,0.6312419811575629,0.7595139511494668,yes
+Beauty & Personal Care vs Electronics: age (per 10 years),Category choice (multinomial logit),0.1,0.11943222638581029,0.08313325028043525,0.15573120249118533,yes
+Beauty & Personal Care vs Electronics: female (vs male),Category choice (multinomial logit),1.4,1.4185522930423997,1.3554741040581226,1.4816304820266768,yes
+Grocery & Gourmet vs Electronics: age (per 10 years),Category choice (multinomial logit),0.35,0.3399563594108194,0.30421575831916914,0.3756969605024697,yes
+Grocery & Gourmet vs Electronics: female (vs male),Category choice (multinomial logit),0.5,0.5233903657993415,0.4590197299669827,0.5877610016317003,yes
+Books & Stationery vs Electronics: age (per 10 years),Category choice (multinomial logit),0.05000000000000002,0.06788319465232313,0.022645481323384807,0.11312090798126145,yes
+Books & Stationery vs Electronics: female (vs male),Category choice (multinomial logit),0.5,0.5185029010977659,0.4414073906815896,0.5955984115139422,yes
+Health & Fitness vs Electronics: age (per 10 years),Category choice (multinomial logit),0.65,0.6386084882093306,0.5987966516294649,0.6784203247891962,yes
+Health & Fitness vs Electronics: female (vs male),Category choice (multinomial logit),0.5,0.45736413793764336,0.38022900128352344,0.5344992745917633,yes
+Toys & Baby vs Electronics: age (per 10 years),Category choice (multinomial logit),0.2,0.2302359865166765,0.18452739716677904,0.27594457586657395,yes
+Toys & Baby vs Electronics: female (vs male),Category choice (multinomial logit),0.65,0.5542770089140576,0.4731988911924965,0.6353551266356188,NO

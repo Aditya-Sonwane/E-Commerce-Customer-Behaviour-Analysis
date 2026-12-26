@@ -1,0 +1,61 @@
+{
+  "log_unit_price": {
+    "premium": 0.12,
+    "tier_1": 0.06,
+    "tier_2": 0.02,
+    "age_per_year": 0.004
+  },
+  "log_extra_items_rate": {
+    "discount_per_pct_point": 0.02,
+    "premium": 0.08
+  },
+  "orders_per_year_ratio_premium_vs_standard": 1.5,
+  "festive_discount_tilt_per_pct_point": 0.025,
+  "category_age_effect_per_decade_logit": {
+    "Electronics": -0.2,
+    "Fashion": -0.3,
+    "Home & Kitchen": 0.35,
+    "Beauty & Personal Care": -0.1,
+    "Grocery & Gourmet": 0.15,
+    "Books & Stationery": -0.15,
+    "Health & Fitness": 0.45,
+    "Toys & Baby": 0.0
+  },
+  "category_female_effect_logit": {
+    "Electronics": -0.3,
+    "Fashion": 0.5,
+    "Home & Kitchen": 0.2,
+    "Beauty & Personal Care": 0.9,
+    "Grocery & Gourmet": 0.0,
+    "Books & Stationery": 0.0,
+    "Health & Fitness": 0.0,
+    "Toys & Baby": 0.15
+  },
+  "category_male_effect_logit": {
+    "Electronics": 0.2,
+    "Fashion": 0.0,
+    "Home & Kitchen": 0.0,
+    "Beauty & Personal Care": 0.0,
+    "Grocery & Gourmet": 0.0,
+    "Books & Stationery": 0.0,
+    "Health & Fitness": 0.0,
+    "Toys & Baby": 0.0
+  },
+  "cod_extra_cancellation_probability": 0.06,
+  "return_probability_by_category": {
+    "Electronics": 0.06,
+    "Fashion": 0.13,
+    "Home & Kitchen": 0.05,
+    "Beauty & Personal Care": 0.06,
+    "Grocery & Gourmet": 0.01,
+    "Books & Stationery": 0.02,
+    "Health & Fitness": 0.03,
+    "Toys & Baby": 0.05
+  },
+  "growth_trend_per_day": 0.0005,
+  "diwali_dates": [
+    "2022-10-24",
+    "2023-11-12",
+    "2024-11-01"
+  ]
+}
